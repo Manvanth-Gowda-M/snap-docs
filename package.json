@@ -1,0 +1,9 @@
+{
+  "name": "snap-docs",
+  "version": "1.0.0",
+  "description": "Instant documentation generator for modern developers",
+  "main": "src/index.js",
+  "bin": {
+    "snap-docs": "./bin/snap.js"
+  }
+}
