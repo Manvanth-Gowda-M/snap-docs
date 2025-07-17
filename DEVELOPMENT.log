@@ -48,3 +48,4 @@
 [2025-07-17T03:55:21.000Z] perf: reduce bundle size
 [2025-07-17T05:03:49.000Z] feat: add plugin architecture
 [2025-07-17T06:13:37.000Z] feat: add config support
+[2025-07-17T07:10:54.000Z] fix: correct type mismatch
