@@ -50,3 +50,4 @@
 [2025-07-17T06:13:37.000Z] feat: add config support
 [2025-07-17T07:10:54.000Z] fix: correct type mismatch
 [2025-07-17T08:15:57.000Z] fix: resolve memory leak
+[2025-07-17T08:31:24.000Z] chore: update dependencies
