@@ -59,3 +59,4 @@
 [2025-07-18T08:10:49.000Z] fix: fix argument parsing
 [2025-07-18T09:22:21.000Z] chore: cleanup redundant code
 [2025-07-19T04:14:11.000Z] chore: refactor internal structure
+[2025-07-19T04:36:16.000Z] feat: add config support
