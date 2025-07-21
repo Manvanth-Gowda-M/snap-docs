@@ -61,3 +61,4 @@
 [2025-07-19T04:14:11.000Z] chore: refactor internal structure
 [2025-07-19T04:36:16.000Z] feat: add config support
 [2025-07-21T04:21:36.000Z] perf: optimize memory usage
+[2025-07-21T05:23:23.000Z] fix: patch security vulnerability
