@@ -78,3 +78,4 @@
 [2025-07-29T05:03:56.000Z] chore: refactor internal structure
 [2025-07-30T04:05:16.000Z] fix: correct type mismatch
 [2025-07-30T05:28:44.000Z] chore: update dependencies
+[2025-07-30T05:55:53.000Z] chore: add unit tests
