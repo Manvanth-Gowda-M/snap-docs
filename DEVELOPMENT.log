@@ -91,3 +91,4 @@
 [2025-08-01T08:14:25.000Z] feat: add core logic
 [2025-08-01T08:36:58.000Z] perf: optimize search algorithm
 [2025-08-04T03:56:25.000Z] fix: resolve memory leak
+[2025-08-04T05:23:54.000Z] perf: reduce bundle size
