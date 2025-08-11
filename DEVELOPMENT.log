@@ -127,3 +127,4 @@
 [2025-08-11T03:31:04.000Z] feat: add core logic
 [2025-08-11T05:01:03.000Z] feat: add config support
 [2025-08-11T06:10:36.000Z] fix: fix argument parsing
+[2025-08-11T07:28:04.000Z] fix: fix race condition
