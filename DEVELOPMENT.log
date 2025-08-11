@@ -125,3 +125,4 @@
 [2025-08-08T09:48:57.000Z] fix: patch security vulnerability
 [2025-08-08T10:44:58.000Z] fix: fix race condition
 [2025-08-11T03:31:04.000Z] feat: add core logic
+[2025-08-11T05:01:03.000Z] feat: add config support
