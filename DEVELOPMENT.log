@@ -134,3 +134,4 @@
 [2025-08-11T11:15:09.000Z] feat: add config support
 [2025-08-12T03:35:44.000Z] chore: optimize build script
 [2025-08-12T05:16:37.000Z] fix: resolve memory leak
+[2025-08-12T06:26:18.000Z] chore: update dependencies
