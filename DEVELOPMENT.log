@@ -132,3 +132,4 @@
 [2025-08-11T09:07:56.000Z] feat: add plugin architecture
 [2025-08-11T10:24:53.000Z] fix: patch security vulnerability
 [2025-08-11T11:15:09.000Z] feat: add config support
+[2025-08-12T03:35:44.000Z] chore: optimize build script
