@@ -137,3 +137,4 @@
 [2025-08-12T06:26:18.000Z] chore: update dependencies
 [2025-08-13T03:58:29.000Z] feat: add config support
 [2025-08-13T04:40:22.000Z] feat: implement async handling
+[2025-08-13T06:17:15.000Z] feat: add validation layer
